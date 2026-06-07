@@ -1,0 +1,113 @@
+.sidebar {
+  width: 320px;
+  background: #edf6f5;
+  padding: 25px;
+  border-radius: 25px;
+}
+
+.sidebar h3 {
+  font-size: 20px;
+  margin: 25px 0 15px;
+  color: #111;
+}
+
+.search-input,
+.location-select {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 15px;
+  background: #fff;
+  font-size: 16px;
+  outline: none;
+}
+
+.filter-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.filter-list label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #222;
+  font-size: 16px;
+}
+
+.filter-list span {
+  background: #fff;
+  padding: 3px 10px;
+  border-radius: 20px;
+  color: #666;
+}
+
+.show-btn {
+  width: 100%;
+  background: #38a89d;
+  color: white;
+  border: none;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.salary-range {
+  width: 100%;
+  accent-color: #38a89d;
+}
+
+.salary-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.salary-box button {
+  background: #38a89d;
+  border: none;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tags span {
+  background: #dcefee;
+  color: #38a89d;
+  padding: 8px 14px;
+  border-radius: 20px;
+}
+
+.hire-banner {
+  margin-top: 30px;
+  height: 280px;
+  border-radius: 20px;
+  padding: 30px;
+  background: linear-gradient(
+      rgba(0,0,0,.3),
+      rgba(0,0,0,.3)
+    ),
+    url("/banner.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+.hire-banner h2 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hire-banner p {
+  font-size: 24px;
+}
